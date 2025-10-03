@@ -1,0 +1,4 @@
+*.pkl filter=lfs diff=lfs merge=lfs -text
+*.faiss filter=lfs diff=lfs merge=lfs -text
+LawLLM_store/index.pkl filter=lfs diff=lfs merge=lfs -text
+LawLLM_store/index.faiss filter=lfs diff=lfs merge=lfs -text
